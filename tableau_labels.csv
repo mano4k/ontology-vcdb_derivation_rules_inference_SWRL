@@ -1,0 +1,61 @@
+cid,actions,nb_incidents,lift_mean,suggested_label
+0,"['Backdoor', 'Backdoor or C2', 'Ransomware']",750,7.005968175245185,PersistC2RansomPattern
+1,"['Backdoor or C2', 'C2', 'Capture stored data']",164,30.180200904482952,C2CollectPattern
+2,"['Backdoor or C2', 'Capture stored data', 'Downloader']",162,34.181351384353505,C2StageCollectPattern
+3,"['Backdoor or C2', 'Downloader', 'Phishing']",168,21.0932841768738,PhishC2StagePattern
+4,"['Backdoor', 'C2', 'Capture stored data', 'Downloader']",162,39.96622660401521,PersistC2StageCollectPattern
+5,"['Backdoor or C2', 'Capture stored data', 'Phishing']",163,19.95089222637588,PhishC2CollectPattern
+6,"['Backdoor or C2', 'C2', 'Downloader']",167,31.449529423281312,C2StagePattern
+7,"['Backdoor', 'Backdoor or C2', 'Exploit vuln']",850,7.760172311662741,ExploitPersistC2Pattern
+8,"['Backdoor', 'Backdoor or C2', 'C2', 'Downloader', 'Phishing']",167,34.4712816805105,PhishPersistC2StagePattern
+9,"['Backdoor', 'C2', 'Capture stored data', 'Phishing']",162,33.990392433399016,PhishPersistC2CollectPattern
+10,"['Backdoor or C2', 'C2', 'Capture stored data', 'Downloader', 'Phishing']",162,41.607106575359666,PhishC2StageCollectPattern
+11,"['C2', 'Capture stored data', 'Downloader', 'Phishing']",162,41.88639354240379,PhishC2StageCollectPattern
+12,"['C2', 'Capture stored data', 'Phishing']",162,33.09140141961023,PhishC2CollectPattern
+13,"['Backdoor', 'Exploit vuln', 'Ransomware']",747,7.155210359398243,ExploitPersistRansomPattern
+14,"['Backdoor or C2', 'C2', 'Phishing']",180,19.737995973507896,PhishC2Pattern
+15,"['Backdoor', 'Backdoor or C2', 'C2', 'Capture stored data', 'Downloader', 'Phishing']",162,41.8009022230583,PhishPersistC2StageCollectPattern
+16,"['Backdoor', 'Capture stored data', 'Downloader', 'Phishing']",162,36.28405927521787,PhishPersistStageCollectPattern
+17,"['Backdoor', 'Downloader', 'Phishing']",168,22.192584914642882,PhishPersistStagePattern
+18,"['Backdoor', 'Backdoor or C2', 'Downloader', 'Phishing']",168,23.50570606187593,PhishPersistC2StagePattern
+19,"['Backdoor', 'Backdoor or C2', 'C2', 'Capture stored data', 'Phishing']",162,34.05650020881886,PhishPersistC2CollectPattern
+20,"['Backdoor', 'Backdoor or C2', 'Capture stored data', 'Downloader', 'Phishing']",162,36.374590167688226,PhishPersistC2StageCollectPattern
+21,"['C2', 'Capture stored data', 'Downloader']",162,43.455613488133764,C2StageCollectPattern
+22,"['Capture stored data', 'Downloader', 'Phishing']",162,35.93316782665803,PhishStageCollectPattern
+23,"['Backdoor', 'Backdoor or C2', 'C2', 'Capture stored data', 'Downloader']",162,38.3033901933613,PersistC2StageCollectPattern
+24,"['Backdoor', 'Capture stored data', 'Phishing']",163,21.130285888154244,PhishPersistCollectPattern
+25,"['Backdoor', 'C2', 'Capture stored data']",163,29.115281099209195,PersistC2CollectPattern
+26,"['Disabled controls', 'Tampering']",143,22.97936723602485,TamperDefEvadePattern
+27,"['Backdoor', 'C2', 'Capture stored data', 'Downloader', 'Phishing']",162,41.937637092014704,PhishPersistC2StageCollectPattern
+28,"['Backdoor or C2', 'Exploit vuln', 'Ransomware']",747,7.086400089004982,ExploitC2RansomPattern
+29,"['Backdoor', 'Backdoor or C2', 'Capture stored data']",166,7.985693417955171,PersistC2CollectPattern
+30,"['Backdoor', 'Backdoor or C2', 'Phishing']",200,6.78171862754159,PhishPersistC2Pattern
+31,"['Backdoor', 'C2', 'Downloader', 'Phishing']",167,34.64489195042179,PhishPersistC2StagePattern
+32,"['Backdoor or C2', 'Capture stored data', 'Downloader', 'Phishing']",162,36.16216166215212,PhishC2StageCollectPattern
+33,"['Backdoor', 'Backdoor or C2', 'C2', 'Downloader']",167,27.241722079128643,PersistC2StagePattern
+34,"['Backdoor', 'C2', 'Phishing']",178,21.007491253521447,PhishPersistC2Pattern
+35,"['Backdoor', 'Backdoor or C2', 'Capture stored data', 'Downloader']",162,29.676697570743595,PersistC2StageCollectPattern
+36,"['Backdoor', 'Backdoor or C2', 'C2', 'Capture stored data']",163,26.75755374973148,PersistC2CollectPattern
+37,"['Backdoor', 'Backdoor or C2', 'C2']",187,7.888228045811644,PersistC2Pattern
+38,"['Backdoor', 'Backdoor or C2', 'Capture stored data', 'Phishing']",163,22.941433015773093,PhishPersistC2CollectPattern
+39,"['C2', 'Downloader', 'Phishing']",167,34.36827404598647,PhishC2StagePattern
+40,"['Backdoor', 'Backdoor or C2', 'C2', 'Phishing']",178,22.138607183346217,PhishPersistC2Pattern
+41,"['Backdoor', 'Backdoor or C2', 'Exploit vuln', 'Ransomware']",747,8.319901930666981,ExploitPersistC2RansomPattern
+42,"['Backdoor', 'Capture stored data', 'Downloader']",162,32.13908113709032,PersistStageCollectPattern
+43,"['Backdoor or C2', 'C2', 'Capture stored data', 'Downloader']",162,39.392241369646854,C2StageCollectPattern
+44,"['Backdoor', 'C2', 'Downloader']",167,30.12917070778039,PersistC2StagePattern
+45,"['Backdoor', 'Backdoor or C2', 'Downloader']",170,8.191671159282718,PersistC2StagePattern
+46,"['Backdoor or C2', 'C2', 'Downloader', 'Phishing']",167,34.030138204437165,PhishC2StagePattern
+47,"['Backdoor or C2', 'C2', 'Capture stored data', 'Phishing']",162,33.32966210681602,PhishC2CollectPattern
+48,"['Phishing', 'Use of stolen creds']",181,7.813024322844704,PhishCredAbusePattern
+49,"['Disabled controls', 'Theft']",130,3.2519639835629683,TheftDefEvadePattern
+50,"['Exploit vuln', 'Ransomware']",756,5.141855822550832,ExploitRansomPattern
+51,"['Backdoor', 'Ransomware']",750,5.790795533181257,PersistRansomPattern
+52,"['Backdoor', 'Downloader']",170,8.023796085675029,PersistStagePattern
+53,"['Backdoor', 'Capture stored data']",166,7.45588793767564,PersistCollectPattern
+54,"['Backdoor', 'C2']",187,7.733827217232319,PersistC2Pattern
+55,"['Backdoor', 'Phishing']",200,3.876653220047715,PhishPersistPattern
+56,"['Backdoor or C2', 'Downloader']",170,7.872853387033617,C2StagePattern
+57,"['Backdoor or C2', 'Capture stored data']",167,7.359698711806664,C2CollectPattern
+58,"['Backdoor or C2', 'C2']",202,8.197029702970298,C2Pattern
+59,"['Backdoor or C2', 'Phishing']",202,3.8417633410672853,PhishC2Pattern
